@@ -11,7 +11,7 @@ This directory is independent and community-driven. Cereboto maintains the list 
 ## Contents
 
 - [Single-arm / dual-arm manipulators](#single-arm-dual-arm-manipulators) (4)
-- [Humanoids](#humanoids) (4)
+- [Humanoids](#humanoids) (5)
 - [Mobile manipulators](#mobile-manipulators) (4)
 - [Quadruped / legged](#quadruped-legged) (4)
 - [Dexterous hands & grippers](#dexterous-hands-grippers) (10)
@@ -35,6 +35,7 @@ This directory is independent and community-driven. Cereboto maintains the list 
 | --- | --- | --- |
 | <img src="https://lite.berkeley-humanoid.org/static/berkeley-humaonid-lite-cover.png" alt="Berkeley Humanoid Lite" width="120"> | [Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) | An open, largely 3D-printed research humanoid with modular cycloidal gearboxes, designed so that parts can be sourced from common e-commerce vendors. |
 | <img src="https://raw.githubusercontent.com/FFTAI/Wiki-GRx-Pipeline/FourierN1/pictures/developer_banner.png" alt="Fourier N1" width="120"> | [Fourier N1](https://fftai.com/ecosystem/n1) | Fourier's first open-release humanoid (Nexus-01): a 1.3 m, 38 kg, 23-DoF platform with official BOM, drawings, assembly guides, and SDK documentation. |
+| <img src="https://github.com/user-attachments/assets/e7bc975c-ab70-4ce5-a882-225468f9ffff" alt="Microban" width="120"> | [Microban](https://github.com/Rhoban/microban) | A compact (~30 cm), fully 3D-printable DIY humanoid with 19 Dynamixel XL330-M288-T servomotors and a Raspberry Pi Zero 2W, with public CAD (STL and STEP), assembly docs, and a custom Python control stack. |
 | <img src="https://raw.githubusercontent.com/poppy-project/poppy-humanoid/master/doc/img/poppy-humanoid-github.jpg" alt="Poppy Humanoid" width="120"> | [Poppy Humanoid](https://www.poppy-station.org/) | A modular, 3D-printed educational and research humanoid with 25 Dynamixel actuators, historically one of the most widely documented open humanoid kits. |
 | <img src="https://raw.githubusercontent.com/hshi74/toddlerbot/main/docs/_static/banner.png" alt="ToddlerBot" width="120"> | [ToddlerBot](https://toddlerbot.github.io/) | An open, ML-oriented loco-manipulation humanoid platform with a public BOM, assembly manual, and simulation-to-real software stack. |
 
