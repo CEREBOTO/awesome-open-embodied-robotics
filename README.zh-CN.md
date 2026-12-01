@@ -11,7 +11,7 @@
 ## 目录
 
 - [单臂 / 双臂机械臂](#单臂-双臂机械臂)（4）
-- [人形机器人](#人形机器人)（4）
+- [人形机器人](#人形机器人)（5）
 - [移动操作机器人](#移动操作机器人)（5）
 - [四足 / 腿式机器人](#四足-腿式机器人)（4）
 - [灵巧手与夹爪](#灵巧手与夹爪)（11）
@@ -35,6 +35,7 @@
 | --- | --- | --- |
 | <img src="https://lite.berkeley-humanoid.org/static/berkeley-humaonid-lite-cover.png" alt="Berkeley Humanoid Lite" width="120"> | [Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) | 开放的、以 3D 打印为主的研究用人形机器人，采用模块化摆线减速器，零件可从常见电商采购。 |
 | <img src="https://raw.githubusercontent.com/FFTAI/Wiki-GRx-Pipeline/FourierN1/pictures/developer_banner.png" alt="傅利叶 N1" width="120"> | [傅利叶 N1](https://fftai.com/ecosystem/n1) | 傅利叶首款开源发布的人形机器人（Nexus-01）：身高 1.3 米、体重 38 公斤、23 自由度，官方提供 BOM、图纸、装配指南和 SDK 文档。 |
+| <img src="https://github.com/user-attachments/assets/e7bc975c-ab70-4ce5-a882-225468f9ffff" alt="Microban" width="120"> | [Microban](https://github.com/Rhoban/microban) | 紧凑（约 30 厘米）、零件可完全 3D 打印的 DIY 人形机器人，使用 19 个 Dynamixel XL330-M288-T 舵机和树莓派 Zero 2W，并公开 CAD（STL 与 STEP）、装配文档和一套自定义 Python 控制栈。 |
 | <img src="https://raw.githubusercontent.com/poppy-project/poppy-humanoid/master/doc/img/poppy-humanoid-github.jpg" alt="Poppy Humanoid" width="120"> | [Poppy Humanoid](https://www.poppy-station.org/) | 模块化、可 3D 打印的教育与研究用人形机器人，使用 25 个 Dynamixel 执行器，是文档较完整的早期开源人形套件之一。 |
 | <img src="https://raw.githubusercontent.com/hshi74/toddlerbot/main/docs/_static/banner.png" alt="ToddlerBot" width="120"> | [ToddlerBot](https://toddlerbot.github.io/) | 面向机器学习的开源运动-操作人形平台，提供公开 BOM、装配手册以及仿真到实物的软件栈。 |
 

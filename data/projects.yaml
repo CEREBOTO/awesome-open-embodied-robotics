@@ -85,7 +85,7 @@ categories:
 - id: humanoids
   title: Humanoids
   title_zh: 人形机器人
-  comparison_en: All four are presented as open humanoid platforms, but they differ in cost band, license,
+  comparison_en: All five are presented as open humanoid platforms, but they differ in cost band, license,
     and completeness. Berkeley Humanoid Lite emphasizes a sub-USD 5,000, largely 3D-printed build with
     MIT-licensed code and CC BY-SA 4.0 assets, plus Isaac Lab support. ToddlerBot is a smaller loco-manipulation
     research humanoid (30 active DoF in official materials) with MIT-licensed code and a non-commercial
@@ -94,12 +94,20 @@ categories:
     and uses CC BY-SA 4.0 hardware with GPL-3.0 software; the main CAD repo has not been committed to
     since 2021. As of 2026-11-21, www.poppy-project.org, docs.poppy-project.org, and forum.poppy-project.org do not resolve. Fourier N1 is a 23-DoF, 1.3 m / 38 kg industrial-origin open release with official hardware
     downloads, but the hardware license was not located, and the public GitHub side is documentation and
-    SDK-related repositories rather than a single monorepo.
-  comparison_zh: 四款都被定位为开放人形平台，但价位、许可证和完整程度差别很大。Berkeley Humanoid Lite 强调低于 5,000 美元、以 3D 打印为主的可复现方案，代码
+    SDK-related repositories rather than a single monorepo. Microban is a compact (~30 cm), fully
+    3D-printable DIY humanoid with 19 Dynamixel XL330-M288-T servomotors, a Raspberry Pi Zero 2W, and a
+    Pollen Robotics RPI Robot Hat. Official docs/bom.md lists about USD 567 for the robot, or about USD 623
+    including the Dynamixel U2D2 and U2D2 Power Hub. cad/ is CC BY-NC-SA 4.0 and the control software is
+    GPL-3.0; the README also places documentation under CC BY-NC-SA 4.0 and says commercial sale or
+    commercial use of the design needs prior written permission. The confirmed software stack is MuJoCo,
+    and no official shop was found.
+  comparison_zh: 五款都被定位为开放人形平台，但价位、许可证和完整程度差别很大。Berkeley Humanoid Lite 强调低于 5,000 美元、以 3D 打印为主的可复现方案，代码
     MIT、资源 CC BY-SA 4.0，并支持 Isaac Lab。ToddlerBot 是更小型的运动-操作研究平台（官方材料为 30 个主动自由度），代码 MIT，设计文件为非商业性的 CC
     BY-NC-SA；项目论文写明建造成本低于 6,000 美元。Poppy Humanoid 是这里历史最长的教育/研究平台（25 个 Dynamixel 执行器，官方 BOM 约 8,000–9,000
     美元），硬件 CC BY-SA 4.0、软件 GPL-3.0；主 CAD 仓库自 2021 年以来没有新的提交。截至 2026-11-21，www.poppy-project.org、docs.poppy-project.org 与 forum.poppy-project.org 已无法解析。Fourier N1 是 23 自由度、身高 1.3 米、体重 38 公斤的工业背景开源发布，官方提供硬件下载，但我们没有找到硬件许可证；公开
-    GitHub 一侧主要是文档和 SDK 相关仓库，而不是单一的单体仓库。
+    GitHub 一侧主要是文档和 SDK 相关仓库，而不是单一的单体仓库。Microban 是紧凑（约 30 厘米）、零件可完全 3D 打印的 DIY 人形，使用 19 个 Dynamixel
+    XL330-M288-T 舵机、树莓派 Zero 2W 和 Pollen Robotics RPI Robot Hat。官方 docs/bom.md 列出整机约 567 美元，若计入 Dynamixel U2D2
+    与 U2D2 Power Hub 则约 623 美元。cad/ 为 CC BY-NC-SA 4.0，控制软件为 GPL-3.0；README 还将文档归入 CC BY-NC-SA 4.0，并写明商业销售或把设计用于商业产品需要事先书面许可。已确认的软件栈只有 MuJoCo，没有找到官方商店。
 - id: mobile_manipulators
   title: Mobile manipulators
   title_zh: 移动操作机器人
@@ -524,6 +532,86 @@ projects:
   description: 'Fourier''s first open-release humanoid (Nexus-01): a 1.3 m, 38 kg, 23-DoF platform with
     official BOM, drawings, assembly guides, and SDK documentation.'
   description_zh: 傅利叶首款开源发布的人形机器人（Nexus-01）：身高 1.3 米、体重 38 公斤、23 自由度，官方提供 BOM、图纸、装配指南和 SDK 文档。
+- docs: https://github.com/Rhoban/microban/tree/main/docs
+  paper: Unknown
+  type: ''
+  dof: '19 (official README: 19 degrees of freedom / 19 Dynamixel servomotors)'
+  key_specs: 'Official README: about 30 cm tall; fully 3D-printable parts; rechargeable via USB-C; Raspberry
+    Pi Zero 2W; Pollen Robotics RPI Robot Hat.'
+  motors: Dynamixel XL330-M288-T ×19 (official README and docs/bom.md)
+  communication: Dynamixel bus
+  bom_cost: 'Approximately USD 567 for the robot; approximately USD 623 if the Dynamixel U2D2 and U2D2
+    Power Hub configuration tools are included (official docs/bom.md)'
+  bom_cost_source: https://github.com/Rhoban/microban/blob/main/docs/bom.md
+  software_ecosystem:
+  - MuJoCo
+  hardware_license: CC BY-NC-SA 4.0
+  software_license: GPL-3.0
+  license_notes: 'Official LICENSE file is dual-license text: cad/ is CC BY-NC-SA 4.0; "control software
+    (all other folders and files)" is GNU GPL v3.0. Official README says Hardware & Documentation (CAD,
+    STL, Docs) are CC BY-NC-SA 4.0 and Software (source code) is GPL v3. That is a wording difference
+    about documentation (the README includes documentation; the LICENSE sentence covers cad/ and then
+    calls all other folders and files control software). Copyright (c) 2026 Marc Duclusaud. README states
+    hobbyists, makers, and researchers may build and modify for personal, educational, or academic
+    research use, but commercial entities cannot sell the robot, parts/kits, or use the design in
+    commercial products without prior explicit written permission or a commercial license. That statement
+    is not a purchase channel.'
+  repo_stars: '732'
+  repo_last_commit: '2026-09-10T00:04:15Z'
+  repo_activity_as_of: '2026-12-01'
+  repo_activity_source: Stars from the GitHub REST API get_repository on 2026-12-01 (Asia/Shanghai); last
+    default-branch commit from list_commits on main.
+  purchase_channels: Unknown
+  cereboto_related: false
+  disclosure: ''
+  verification_status: source_checked
+  verification_notes: ''
+  sources:
+    repo:
+    - https://github.com/Rhoban/microban
+    licenses:
+    - https://github.com/Rhoban/microban/blob/main/LICENSE
+    - https://github.com/Rhoban/microban/blob/main/README.md
+    docs:
+    - https://github.com/Rhoban/microban/tree/main/docs
+    bom_cost:
+    - https://github.com/Rhoban/microban/blob/main/docs/bom.md
+    specs:
+    - https://github.com/Rhoban/microban/blob/main/README.md
+    - https://github.com/Rhoban/microban/blob/main/docs/bom.md
+  notes: 'No separate official project site; the repository homepage is empty, so website is Unknown.
+    The official Onshape assembly is CAD, not a website and not a purchase channel:
+    https://cad.onshape.com/documents/d424992a192a8ce34ffce163/v/7de3e6e40f0e1185d169e6d9/e/b34620a03cc3a684006c5867?renderMode=0&uiState=6a2fccab8e6d9214d2644ca7.
+    The official citation includes Zenodo software DOI 10.5281/zenodo.20784789
+    (https://doi.org/10.5281/zenodo.20784789); this is not a paper. The README license badge text also
+    mentions zenodo.18470949, which disagrees with the citation and link. The official README gives a
+    looser USD 550–600 range; the recorded cost is the docs/bom.md figure. docs/bom.md links to Amazon,
+    Robotis, AliExpress, and other component vendors; those third-party links are not purchase channels.
+    The Pollen RPI Robot Hat is an open board to be manufactured
+    (https://github.com/pollen-robotics/elec_RPI_Robot_HAT); that GitHub link is also not a purchase
+    channel. There is no official Microban shop or official kit purchase page. The official walk is an
+    ONNX policy. The training pipeline is a separate repository, https://github.com/MarcDcls/mjlab_microban,
+    and is not a second directory project. Official usage docs provide make sim / make viewer, and
+    pyproject.toml has a sim extra with mujoco>=3.8.1. Some official clone and image-release URLs in
+    the docs still say https://github.com/MarcDcls/microban. A get_repository call on MarcDcls/microban
+    resolves to the same repository id as Rhoban/microban (id 1230832604). The repo field uses
+    Rhoban/microban. Last default-branch commit is d0a128d180ecfce69eaaf31b295a0fce31280bfd ("Update
+    warning note on R33"); GitHub pushed_at was later (2026-11-01T10:25:04Z) and is not used as
+    repo_last_commit. Repository created_at is 2026-05-06T11:13:44Z.'
+  website: Unknown
+  repo: https://github.com/Rhoban/microban
+  image_url: "https://github.com/user-attachments/assets/e7bc975c-ab70-4ce5-a882-225468f9ffff"
+  image_source: "https://github.com/Rhoban/microban"
+  id: microban
+  name: Microban
+  name_zh: Microban
+  category: humanoids
+  maintainer: Marc Duclusaud (Rhoban team, LaBRI, University of Bordeaux)
+  description: A compact (~30 cm), fully 3D-printable DIY humanoid with 19 Dynamixel XL330-M288-T
+    servomotors and a Raspberry Pi Zero 2W, with public CAD (STL and STEP), assembly docs, and a custom
+    Python control stack.
+  description_zh: 紧凑（约 30 厘米）、零件可完全 3D 打印的 DIY 人形机器人，使用 19 个 Dynamixel XL330-M288-T 舵机和树莓派 Zero 2W，并公开
+    CAD（STL 与 STEP）、装配文档和一套自定义 Python 控制栈。
 - docs: https://github.com/poppy-project/poppy-docs/tree/master/en/assembly-guides/poppy-humanoid
   paper: Unknown
   type: ''
