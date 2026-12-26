@@ -13,7 +13,7 @@
 - [单臂 / 双臂机械臂](#单臂-双臂机械臂)（4）
 - [人形机器人](#人形机器人)（5）
 - [移动操作机器人](#移动操作机器人)（5）
-- [四足 / 腿式机器人](#四足-腿式机器人)（4）
+- [四足 / 腿式机器人](#四足-腿式机器人)（5）
 - [灵巧手与夹爪](#灵巧手与夹爪)（11）
 - [遥操作与数据采集装置](#遥操作与数据采集装置)（7）
 - [桌面 / 教育机器人](#桌面-教育机器人)（3）
@@ -58,6 +58,7 @@
 | 图片 | 项目 | 简介 |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Alexhuge1/Alexbotmini_hardware/main/1_Mechanic/Alexbotmini_V1.0/4_Photos/alexbotmini_stand.jpg" alt="AlexbotMini" width="120"> | [AlexbotMini](https://roboparty.feishu.cn/wiki/IRANwwUcWi8EpLkuGC3c3G3Envf) | 面向强化学习步态研究的开源双足机器人，提供机械、硬件和算法相关仓库。 |
+| <img src="https://raw.githubusercontent.com/abdumutalipabay0/itwalks/main/dog/pictures/hero.webp" alt="itwalks 机器狗" width="120"> | [itwalks 机器狗](https://abdumutalipabay0.github.io/itwalks/) | 可 3D 打印的四足机器人，使用十二个普通舵机（MG996R 或 DS3218 至 DS3235）和 ESP32，整机由一个参数化文件生成，附打印排版、采购清单、图文装配指南以及 MJCF 和 URDF 模型。 |
 | <img src="https://raw.githubusercontent.com/MuShibo/Micro-Wheeled_leg-Robot/master/4.Docs/Image/RobotReal.jpg" alt="桌面轮足机器人" width="120"> | [桌面轮足机器人](https://github.com/MuShibo/Micro-Wheeled_leg-Robot) | 桌面级双轮腿机器人，主控为 ESP32，腿部使用飞特总线舵机，轮部使用 simpleFOC 无刷驱动。 |
 | <img src="https://github.com/user-attachments/assets/e240c06e-769f-4c87-b65f-189a442cf1e9" alt="Open Duck Mini" width="120"> | [Open Duck Mini](https://github.com/apirrone/Open_Duck_Mini) | 受迪士尼 BDX 机器人启发的桌面尺度开源双足，提供公开 BOM、打印文件以及独立的运行时仓库。 Disclosure: sold by Cereboto |
 | <img src="https://raw.githubusercontent.com/unitreerobotics/Qmini/main/images/Qmini.jpeg" alt="宇树 Qmini" width="120"> | [宇树 Qmini](https://github.com/unitreerobotics/Qmini) | 可完全 3D 打印的开源双足，使用 11 个宇树 8010 电机，参考主控为树莓派 4B，并有配套的强化学习部署栈。 |

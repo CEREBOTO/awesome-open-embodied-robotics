@@ -13,7 +13,7 @@ This directory is independent and community-driven. Cereboto maintains the list 
 - [Single-arm / dual-arm manipulators](#single-arm-dual-arm-manipulators) (4)
 - [Humanoids](#humanoids) (5)
 - [Mobile manipulators](#mobile-manipulators) (5)
-- [Quadruped / legged](#quadruped-legged) (4)
+- [Quadruped / legged](#quadruped-legged) (5)
 - [Dexterous hands & grippers](#dexterous-hands-grippers) (11)
 - [Teleoperation & data-collection devices](#teleoperation-data-collection-devices) (7)
 - [Desktop / educational robots](#desktop-educational-robots) (3)
@@ -58,6 +58,7 @@ This directory is independent and community-driven. Cereboto maintains the list 
 | Image | Project | Summary |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Alexhuge1/Alexbotmini_hardware/main/1_Mechanic/Alexbotmini_V1.0/4_Photos/alexbotmini_stand.jpg" alt="AlexbotMini" width="120"> | [AlexbotMini](https://roboparty.feishu.cn/wiki/IRANwwUcWi8EpLkuGC3c3G3Envf) | An open biped aimed at reinforcement-learning locomotion research, with mechanics, hardware, and algorithm repositories. |
+| <img src="https://raw.githubusercontent.com/abdumutalipabay0/itwalks/main/dog/pictures/hero.webp" alt="itwalks dog" width="120"> | [itwalks dog](https://abdumutalipabay0.github.io/itwalks/) | A 3D-printable quadruped with twelve hobby servos (MG996R, DS3225 or DS3235) and an ESP32, drawn as one parametric file, with print plates, a parts list, a picture guide and MJCF and URDF models. |
 | <img src="https://raw.githubusercontent.com/MuShibo/Micro-Wheeled_leg-Robot/master/4.Docs/Image/RobotReal.jpg" alt="Micro Wheeled-leg Robot" width="120"> | [Micro Wheeled-leg Robot](https://github.com/MuShibo/Micro-Wheeled_leg-Robot) | A desktop-scale two-wheeled-leg robot with an ESP32 controller, Feetech bus servos in the legs, and simpleFOC wheel drives. |
 | <img src="https://github.com/user-attachments/assets/e240c06e-769f-4c87-b65f-189a442cf1e9" alt="Open Duck Mini" width="120"> | [Open Duck Mini](https://github.com/apirrone/Open_Duck_Mini) | A desktop-scale open biped inspired by Disney's BDX droid, with a public BOM, print files, and a separate runtime repository. Disclosure: sold by Cereboto |
 | <img src="https://raw.githubusercontent.com/unitreerobotics/Qmini/main/images/Qmini.jpeg" alt="Unitree Qmini" width="120"> | [Unitree Qmini](https://github.com/unitreerobotics/Qmini) | A fully 3D-printable open biped that uses 11 Unitree 8010 motors and a Raspberry Pi 4B reference computer, with a companion RL deployment stack. |
