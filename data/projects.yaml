@@ -145,11 +145,14 @@ categories:
     total BOM price was not found. AlexbotMini is a Fourier-sponsored 1.2 m-class biped (source and README:
     700 mm lower body + 500 mm upper body) whose hardware repo is BSD-3-Clause; a public BOM total was
     not confirmed. The Micro Wheeled-leg Robot is a desktop two-wheeled-leg design with an ESP32 controller,
-    Feetech bus servos in the legs, and FOC wheel motors; no LICENSE file was found in the repository.'
+    Feetech bus servos in the legs, and FOC wheel motors; no LICENSE file was found in the repository.
+    The itwalks dog, added later, is a classic quadruped: twelve hobby servos, an ESP32, printed parts,
+    everything under MIT.'
   comparison_zh: 这一批里其实没有经典四足，全部是双足或轮腿，是从源网站的「双足机器人」分类改归到本类的。Open Duck Mini 是桌面尺度（约 42 厘米）双足，官方枢纽仓库写明完整
     BOM 低于 400 美元，使用飞特 STS3215，许可证为 Apache-2.0。宇树 Qmini 是可 3D 打印双足，使用 11 个宇树 8010 电机，参考主控为树莓派 4B；官方仓库为
     CC BY-NC-SA 4.0，没有找到 BOM 总价。AlexbotMini 是傅利叶赞助的约 1.2 米级双足（README：下半身 700 毫米、上半身 500 毫米），硬件仓库为 BSD-3-Clause；未确认到公开的
     BOM 总价。桌面轮足机器人是桌面级双轮腿设计，主控 ESP32，腿部为飞特总线舵机，轮部为 FOC 无刷电机；仓库中没有找到 LICENSE 文件。
+    之后加入的 itwalks 机器狗是经典四足：十二个普通舵机、ESP32、3D 打印零件，全部采用 MIT 许可证。
 - id: hands_grippers
   title: Dexterous hands & grippers
   title_zh: 灵巧手与夹爪
@@ -1057,6 +1060,61 @@ projects:
   description: An open biped aimed at reinforcement-learning locomotion research, with mechanics, hardware,
     and algorithm repositories.
   description_zh: 面向强化学习步态研究的开源双足机器人，提供机械、硬件和算法相关仓库。
+- docs: https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md
+  paper: Unknown
+  type: quadruped
+  dof: '12 (three servos per leg: hip roll, hip pitch, knee)'
+  key_specs: 'Official README: 346 mm long, 2.8 kg with battery; no printed part needs support;
+    0.25 m/s in simulation with DS3235 servos, 0.17 m/s in simulation with MG996R'
+  motors: DS3218, DS3225 or DS3235 hobby servos ×12 (same printed parts); or MG996R ×12 (own print files)
+  communication: PWM from a PCA9685 servo board (I2C); ESP32 with its own WiFi page for the phone
+  bom_cost: 'About USD 640 with DS3235 servos, about USD 440 with MG996R (official
+    parts.md)'
+  bom_cost_source: https://github.com/abdumutalipabay0/itwalks/blob/main/dog/parts.md
+  software_ecosystem:
+  - MuJoCo
+  hardware_license: MIT
+  software_license: MIT
+  license_notes: One LICENSE file (MIT) covers the whole repository, print files included.
+  repo_stars: '6'
+  repo_last_commit: '2026-12-26T20:54:20Z'
+  repo_activity_as_of: '2026-12-27'
+  repo_activity_source: Stars and last default-branch commit from the GitHub REST API on 2026-12-27.
+  purchase_channels: Unknown
+  cereboto_related: false
+  disclosure: ''
+  verification_status: unverified
+  verification_notes: Submitted by the maintainer of the project. Speeds are from the MuJoCo simulation
+    in the repository.
+  sources:
+    website:
+    - https://abdumutalipabay0.github.io/itwalks/
+    repo:
+    - https://github.com/abdumutalipabay0/itwalks
+    licenses:
+    - https://github.com/abdumutalipabay0/itwalks/blob/main/LICENSE
+    docs:
+    - https://github.com/abdumutalipabay0/itwalks/blob/main/dog/build.md
+    bom_cost:
+    - https://github.com/abdumutalipabay0/itwalks/blob/main/dog/parts.md
+    specs:
+    - https://github.com/abdumutalipabay0/itwalks/blob/main/dog/README.md
+    - https://github.com/abdumutalipabay0/itwalks/blob/main/dog/walk/report.md
+  notes: The images are renders of the CAD model. The robot is one parametric Python file (dog.py), which
+    writes the print files, robot.xml, robot.urdf, the parts list and the building guide.
+  website: https://abdumutalipabay0.github.io/itwalks/
+  repo: https://github.com/abdumutalipabay0/itwalks
+  image_url: "https://raw.githubusercontent.com/abdumutalipabay0/itwalks/main/dog/pictures/hero.webp"
+  image_source: "https://github.com/abdumutalipabay0/itwalks/tree/main/dog"
+  id: itwalks-dog
+  name: itwalks dog
+  name_zh: itwalks 机器狗
+  category: legged
+  maintainer: Abay Abdumutalip
+  description: A 3D-printable quadruped with twelve hobby servos (MG996R, DS3225 or DS3235) and an ESP32,
+    drawn as one parametric file, with print plates, a parts list, a picture guide and MJCF and URDF models.
+  description_zh: 可 3D 打印的四足机器人，使用十二个普通舵机（MG996R 或 DS3218 至 DS3235）和 ESP32，整机由一个参数化文件生成，附打印排版、采购清单、图文装配指南以及 MJCF
+    和 URDF 模型。
 - docs: Unknown
   paper: Unknown
   type: wheeled_leg
